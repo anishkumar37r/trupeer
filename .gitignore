@@ -1,0 +1,39 @@
+# Node modules
+node_modules/
+
+# Playwright reports
+playwright-report/
+test-results/
+blob-report/
+
+# Playwright traces, videos, screenshots
+test-results/
+*.zip
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+
+# Coverage
+coverage/
+
+# TypeScript cache
+*.tsbuildinfo
